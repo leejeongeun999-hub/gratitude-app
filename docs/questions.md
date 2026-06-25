@@ -30,10 +30,10 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | Day | 질문 |
 |-----|------|
 | 3 | What's something you own that cost almost nothing but makes you inexplicably happy? |
-| 20 | Name one texture, color, or sound you noticed today. |
+| 20 | What's a texture, color, or sound you noticed today that you usually just walk past? |
 | 37 | What's something you walk past often but actually love? |
 | 54 | What's a tiny daily ritual that feels surprisingly good? |
-| 71 | What small act of kindness did you witness or receive recently? |
+| 71 | What's something you noticed today that most people would have walked right past? |
 
 ### 4. Body & Senses (몸·감각)
 | Day | 질문 |
@@ -47,7 +47,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 ### 5. Myself (나 자신)
 | Day | 질문 |
 |-----|------|
-| 5 | What's something about yourself you've come to accept recently? |
+| 5 | What's a habit or quirk of yours that you've actually come to like? |
 | 22 | What's a quality you have that you don't give yourself enough credit for? |
 | 39 | What's something you do differently from most people around you? |
 | 56 | What's something you know about yourself now that you didn't know a year ago? |
@@ -58,7 +58,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 |-----|------|
 | 6 | What's something that went wrong recently but turned out fine — or even better than planned? |
 | 23 | What's a mistake you made that taught you something you actually needed to learn? |
-| 40 | Think of a difficult period from your past. What grew out of it? |
+| 40 | What's a situation you were dreading that ended up being surprisingly okay? |
 | 57 | Is there something that frustrated you recently that also showed you what you care about? |
 | 74 | What's something that annoyed you recently but made you laugh about it afterward? |
 
@@ -66,7 +66,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | Day | 질문 |
 |-----|------|
 | 7 | What's something small you're looking forward to tomorrow? |
-| 24 | Is there an experience you're excited about, near or far? |
+| 24 | What's something on your calendar — or just on your mind — that you keep looking forward to? |
 | 41 | What's something you're hoping to try for the first time? |
 | 58 | What season are you looking forward to, and what specifically about it? |
 | 75 | What would make next week feel good? |
@@ -77,7 +77,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 8 | Think of a friendship that has lasted a long time. What has kept it going? |
 | 25 | What's something a loved one does that you've stopped noticing but actually love? |
 | 42 | When did someone really listen to you recently? How did it feel? |
-| 59 | What's a conversation you've had lately that stayed with you? |
+| 59 | What did someone say to you recently that you've been thinking about since? |
 | 76 | Is there a relationship in your life that's grown deeper over time? What changed it? |
 
 ### 9. Achievement (성취)
@@ -85,8 +85,8 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 |-----|------|
 | 9 | What's something you did this week that was harder than it looked? |
 | 26 | What's a skill you've built quietly over the years? |
-| 43 | Think of something you almost gave up on but didn't. How does that feel now? |
-| 60 | What's something you finished recently that you're proud of, even if it was small? |
+| 43 | What's something you kept showing up for even when it wasn't fun yet? |
+| 60 | What's something you crossed off your list recently that felt really good to finish? |
 | 77 | What's something you did recently that you didn't know you had it in you to do? |
 
 ### 10. Flow (몰입)
@@ -95,8 +95,8 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 10 | When did time disappear for you recently? |
 | 27 | What activity makes you forget to check your phone? |
 | 44 | What were you doing the last time you felt completely absorbed? |
-| 61 | What's something you do where you look up and realize an hour has already passed? |
-| 78 | What's something you made or built — with your hands, words, or ideas — that you're still proud of? |
+| 61 | What's something you do so naturally that you forget other people might find it hard? |
+| 78 | What's something you started doing just to try it, and then couldn't stop? |
 
 ### 11. Meaning (의미)
 | Day | 질문 |
@@ -114,7 +114,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 29 | What belief have you quietly let go of? |
 | 46 | What's something you used to be afraid of that doesn't scare you as much anymore? |
 | 63 | What's the most useful thing you've learned in the last few months? |
-| 80 | What part of you has changed the most in the past few years? |
+| 80 | What's something you stopped doing that you used to think was essential? |
 
 ### 13. Nature (자연)
 | Day | 질문 |
@@ -131,7 +131,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 14 | What's something small you did for someone else today or recently? |
 | 31 | When did helping someone feel genuinely rewarding? |
 | 48 | Is there someone in your life who gives a lot quietly? What do they do? |
-| 65 | What's the most meaningful thing you've ever given someone — not a gift, but something else? |
+| 65 | What's something you gave someone that cost you nothing but meant a lot to them? |
 | 82 | When did showing up for someone matter more than you expected? |
 
 ### 15. Self-Care (몸 돌봄)
@@ -141,7 +141,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 32 | What does rest actually feel like for you? |
 | 49 | What's something your body is asking for right now? |
 | 66 | When did you last eat something and really taste it? |
-| 83 | What small habit has been helping you feel more like yourself lately? |
+| 83 | What's the one thing you do for yourself that you'd notice immediately if you skipped it? |
 
 ### 16. Stillness (평온)
 | Day | 질문 |
@@ -171,7 +171,7 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 2 | What if | What's one thing in your home you'd genuinely miss if it were gone? |
 | 3 | Small things | What's something you own that cost almost nothing but makes you inexplicably happy? |
 | 4 | Body & senses | What's something your body did well today that you didn't thank it for? |
-| 5 | Myself | What's something about yourself you've come to accept recently? |
+| 5 | Myself | What's a habit or quirk of yours that you've actually come to like? |
 | 6 | Good within difficulty | What's something that went wrong recently but turned out fine — or even better than planned? |
 | 7 | Anticipation | What's something small you're looking forward to tomorrow? |
 | 8 | Depth of relationships | Think of a friendship that has lasted a long time. What has kept it going? |
@@ -186,11 +186,11 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 17 | Hope | What's something small you're quietly hoping for this week? |
 | 18 | People | Think of someone who's been quietly there for you. What do you appreciate about them? |
 | 19 | What if | If you couldn't listen to music for a month, what would you miss most about it? |
-| 20 | Small things | Name one texture, color, or sound you noticed today. |
+| 20 | Small things | What's a texture, color, or sound you noticed today that you usually just walk past? |
 | 21 | Body & senses | What smell instantly takes you somewhere good? |
 | 22 | Myself | What's a quality you have that you don't give yourself enough credit for? |
 | 23 | Good within difficulty | What's a mistake you made that taught you something you actually needed to learn? |
-| 24 | Anticipation | Is there an experience you're excited about, near or far? |
+| 24 | Anticipation | What's something on your calendar — or just on your mind — that you keep looking forward to? |
 | 25 | Depth of relationships | What's something a loved one does that you've stopped noticing but actually love? |
 | 26 | Achievement | What's a skill you've built quietly over the years? |
 | 27 | Flow | What activity makes you forget to check your phone? |
@@ -206,10 +206,10 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 37 | Small things | What's something you walk past often but actually love? |
 | 38 | Body & senses | When did your body feel most at ease this week? |
 | 39 | Myself | What's something you do differently from most people around you? |
-| 40 | Good within difficulty | Think of a difficult period from your past. What grew out of it? |
+| 40 | Good within difficulty | What's a situation you were dreading that ended up being surprisingly okay? |
 | 41 | Anticipation | What's something you're hoping to try for the first time? |
 | 42 | Depth of relationships | When did someone really listen to you recently? How did it feel? |
-| 43 | Achievement | Think of something you almost gave up on but didn't. How does that feel now? |
+| 43 | Achievement | What's something you kept showing up for even when it wasn't fun yet? |
 | 44 | Flow | What were you doing the last time you felt completely absorbed? |
 | 45 | Meaning | If this week had a theme, what would it be? |
 | 46 | Growth | What's something you used to be afraid of that doesn't scare you as much anymore? |
@@ -225,30 +225,30 @@ Day 번호 규칙: 17개 카테고리를 순환 배정 (Day 1→카테고리1, D
 | 56 | Myself | What's something you know about yourself now that you didn't know a year ago? |
 | 57 | Good within difficulty | Is there something that frustrated you recently that also showed you what you care about? |
 | 58 | Anticipation | What season are you looking forward to, and what specifically about it? |
-| 59 | Depth of relationships | What's a conversation you've had lately that stayed with you? |
-| 60 | Achievement | What's something you finished recently that you're proud of, even if it was small? |
-| 61 | Flow | What's something you do where you look up and realize an hour has already passed? |
+| 59 | Depth of relationships | What did someone say to you recently that you've been thinking about since? |
+| 60 | Achievement | What's something you crossed off your list recently that felt really good to finish? |
+| 61 | Flow | What's something you do so naturally that you forget other people might find it hard? |
 | 62 | Meaning | What's a topic you could talk about for an hour without running out of things to say? |
 | 63 | Growth | What's the most useful thing you've learned in the last few months? |
 | 64 | Nature | What's a natural place that makes you feel calm just thinking about it? |
-| 65 | Giving | What's the most meaningful thing you've ever given someone — not a gift, but something else? |
+| 65 | Giving | What's something you gave someone that cost you nothing but meant a lot to them? |
 | 66 | Self-care | When did you last eat something and really taste it? |
 | 67 | Stillness | Is there a moment from today — however small — that felt peaceful? |
 | 68 | Hope | What's something you haven't done yet that you still believe you will? |
 | 69 | People | Who taught you something important without knowing it? |
 | 70 | What if | If your internet went out for a whole weekend, what would you actually end up doing? |
-| 71 | Small things | What small act of kindness did you witness or receive recently? |
+| 71 | Small things | What's something you noticed today that most people would have walked right past? |
 | 72 | Body & senses | What sound makes you feel instantly at home? |
 | 73 | Myself | What does a really good day look like for you? |
 | 74 | Good within difficulty | What's something that annoyed you recently but made you laugh about it afterward? |
 | 75 | Anticipation | What would make next week feel good? |
 | 76 | Depth of relationships | Is there a relationship in your life that's grown deeper over time? What changed it? |
 | 77 | Achievement | What's something you did recently that you didn't know you had it in you to do? |
-| 78 | Flow | What's something you made or built — with your hands, words, or ideas — that you're still proud of? |
+| 78 | Flow | What's something you started doing just to try it, and then couldn't stop? |
 | 79 | Meaning | What's something that's been part of your life for years that still makes you happy every time? |
-| 80 | Growth | What part of you has changed the most in the past few years? |
+| 80 | Growth | What's something you stopped doing that you used to think was essential? |
 | 81 | Nature | What's something in nature that always surprises you? |
 | 82 | Giving | When did showing up for someone matter more than you expected? |
-| 83 | Self-care | What small habit has been helping you feel more like yourself lately? |
+| 83 | Self-care | What's the one thing you do for yourself that you'd notice immediately if you skipped it? |
 | 84 | Stillness | What's something you did recently purely for the pleasure of it, with no goal in mind? |
 | 85 | Hope | What's something you're looking forward to that's still months away but already makes you smile? |
