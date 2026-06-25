@@ -1,194 +1,196 @@
 # Unfold — Design Spec
-**Date:** 2026-06-26  
+**Date:** 2026-06-26
 **Status:** Approved
 
 ---
 
-## 앱 개요
+## Overview
 
-**앱 이름:** Unfold  
-**슬로건:** "1년 동안 매일 하나씩, 나를 알아가는 365개의 질문"
+**App Name:** Unfold
+**Tagline:** "365 questions to know yourself, one day at a time"
 
-과학 기반 감사·웰빙 질문을 하루에 하나씩 보여주는 iOS 앱. 잠금화면 위젯으로 조용히 질문을 보여주고, 탭하면 바로 입력할 수 있게 한다. 가입 없이 즉시 사용, 기록은 기기에만 저장.
-
----
-
-## 핵심 원칙
-
-- 가입·로그인 없이 바로 사용
-- 기록은 기기에만 저장 (서버 없음)
-- AI 없음 — 정해진 질문, 사용자가 직접 작성
-- 한 번 쓰는 데 30초면 충분한 진입장벽
-- Apple 기본앱 스타일: 시스템 폰트, 넉넉한 여백, 깔끔함
-- 광고는 절제: 기록 저장 직후에만, 질문 보거나 적는 순간·위젯엔 광고 없음
+A science-based gratitude and wellbeing app that surfaces one question per day via a lock screen widget. Users tap the widget to open the app and write their answer directly. No sign-up, no push notifications, no AI — just a quiet daily practice.
 
 ---
 
-## 기술 스택
+## Core Principles
 
-| 항목 | 선택 | 이유 |
-|------|------|------|
-| UI 프레임워크 | SwiftUI | Apple 권장 최신 방식, 기본앱 느낌 구현 최적 |
-| 데이터 저장 | SwiftData | iOS 17+, 단순한 구조, 코드 양 적음 |
-| 위젯 | WidgetKit | Apple 공식 잠금화면 위젯 도구 |
-| 광고 | Google AdMob | iOS 광고 표준, 무료 |
-| 지원 버전 | iOS 17 이상 | 2026년 기준 사용자 90%+ 커버 |
-| 플랫폼 | iPhone 전용 (iOS) | 추후 Android는 별도 앱으로 |
+- No sign-up or login — use immediately on launch
+- All data stored on-device only (no server)
+- No AI — fixed questions, user writes the answers
+- Each interaction takes 30 seconds or less
+- Apple-native aesthetic: system fonts, generous whitespace, clean layouts
+- Ads are restrained: only shown immediately after saving a record — never during writing, viewing a question, or on the widget
 
 ---
 
-## 화면 구조
+## Tech Stack
 
-탭바 없음. 화면 3개가 순서대로 연결됨.
+| Item | Choice | Reason |
+|------|--------|--------|
+| UI Framework | SwiftUI | Apple's recommended modern approach; best for native feel |
+| Data Persistence | SwiftData | iOS 17+, minimal boilerplate, simple model |
+| Widget | WidgetKit | Apple's official lock screen widget framework |
+| Ads | Google AdMob | iOS ad standard, free to integrate |
+| Minimum iOS | iOS 17 | Covers 90%+ of users as of 2026 |
+| Platform | iPhone only | Android handled separately if needed later |
+
+---
+
+## Screen Structure
+
+No tab bar. Three screens connected in sequence.
 
 ```
-[잠금화면 위젯]
-      ↓ 탭
-[화면 1: 오늘] ──→ [화면 2: 기록 목록] ──→ [화면 3: 설정]
-                          ↓
-                   [기록 상세 보기]
+[Lock Screen Widget]
+        ↓ tap
+[Screen 1: Today] ──→ [Screen 2: Record List] ──→ [Screen 3: Settings]
+                               ↓
+                       [Record Detail View]
 ```
 
-### 화면 1 — 오늘 (메인)
+### Screen 1 — Today (Main)
 
-- 상단: Day N · 날짜 (예: Day 47 · 6월 26일)
-- 중앙: 오늘의 질문 (크게, 시스템 폰트)
-- 아래: 텍스트 입력칸 (이미 적었으면 내용 채워져 있음)
-- 하단: 저장 버튼
-- 우상단: 기록 보기 버튼 (화면 2로)
-- 이미 저장한 날은 저장 버튼을 "오늘은 이미 적었어요"로 변경하고 비활성화
+- Top: Day N · Date (e.g. Day 47 · June 26)
+- Center: Today's question (large, system font)
+- Below: Text input field (pre-filled if already answered today)
+- Bottom: Save button
+- Top-right: Button to go to Record List (Screen 2)
+- If already saved today: Save button changes to "Already written for today" and is disabled
 
-**저장 후 흐름:**
-1. 저장 완료 메시지 (짧게)
-2. 정확히 30일 전 날짜에 기록이 있으면 → "한 달 전 오늘, 당신은 이렇게 적었어요" 표시
-3. 전면 광고 (AdMob Interstitial)
-4. 오늘 화면으로 복귀
+**Post-save flow:**
+1. Brief save confirmation message
+2. If a record exists exactly 30 days ago → show "A month ago today, you wrote this..."
+3. Full-screen interstitial ad (AdMob)
+4. Return to Today screen
 
-### 화면 2 — 기록 목록
+### Screen 2 — Record List
 
-- 상단: "총 N번 기록 · 요즘 N일 연속"
-- 날짜 역순 카드 리스트
-- 각 카드: 날짜 / Day N / 질문 / 내가 쓴 답 (미리보기)
-- 카드 탭 → 기록 상세 보기
-- 우상단: 설정 버튼 (화면 3으로)
+- Top: "N entries total · N days in a row"
+- Cards in reverse chronological order
+- Each card: date / Day N / question / answer preview
+- Tap card → Record Detail View
+- Top-right: Settings button (Screen 3)
 
-### 기록 상세 보기 (화면 2에서 카드 탭 시)
+### Record Detail View (opened from Screen 2)
 
-- 날짜 / Day N / 카테고리
-- 질문 전체 텍스트
-- 내가 쓴 답변 전체
-- 수정 불가 (읽기 전용) — 과거 기록은 고정
+- Date / Day N / category
+- Full question text
+- Full answer text
+- Read-only — past records cannot be edited
 
-### 화면 3 — 설정
+### Screen 3 — Settings
 
-- 광고 제거 구매 (추후 추가 예정, 화면만 준비)
-- 앱 버전 정보
-- 최대한 단순하게
+- Remove ads purchase (placeholder for future release)
+- App version info
+- Kept as minimal as possible
 
 ---
 
-## 잠금화면 위젯
+## Lock Screen Widget
 
-**종류:** Rectangular (직사각형) 1종만
+**Type:** Rectangular only (one variant)
 
-**표시 내용:**
+**Display:**
 ```
 Day 47
-오늘, 당신이 가장 감사한
-작은 것 하나는 무엇인가요?
+What's one small thing you're
+grateful for today?
 ```
 
-- 시스템 폰트, 잠금화면에 어우러지는 디자인
-- 탭 → 앱 화면 1(오늘)로 딥링크
-- 자정에 다음 날 질문으로 자동 업데이트
+- System font, blends naturally with the lock screen
+- Tap → deep links to Screen 1 (Today)
+- Updates automatically at midnight with the next day's question
 
 ---
 
-## 데이터 모델
+## Data Model
 
-### 질문 (앱 내장, 코드에 고정)
+### Questions (bundled in app, not fetched from server)
 
 ```
 Question {
-  id: Int          // 고유 번호
-  dayNumber: Int   // 1~365 (Day 배정)
-  category: String // 17개 카테고리 중 하나
-  text: String     // 질문 텍스트
+  id: Int          // unique identifier
+  dayNumber: Int   // 1–365 (assigned day)
+  category: String // one of 17 categories
+  text: String     // question text
 }
 ```
 
-- 앱 코드 안에 내장, 서버 없음
-- 질문 추가·수정은 앱 업데이트로
+- Embedded in app code at build time
+- Adding or editing questions requires an app update
 
-### 내 기록 (기기 저장, SwiftData)
+### User Records (on-device, SwiftData)
 
 ```
 Entry {
-  date: String     // 날짜 기준키, "YYYY-MM-DD" 형식 (하루 1개 보장)
-  questionId: Int  // 어떤 질문이었는지
-  answer: String   // 내가 쓴 답변
-  savedAt: Date    // 저장 시각 (타임스탬프)
+  date: String     // primary key, "YYYY-MM-DD" format (one per day)
+  questionId: Int  // which question was shown
+  answer: String   // user's written answer
+  savedAt: Date    // full timestamp of when saved
 }
 ```
 
-- 날짜 기준으로 하루 1개
-- 같은 날 재저장 시 덮어씀
+- One entry per calendar day
+- Re-saving on the same day overwrites the existing entry
 
-### Day 번호 계산
+### Day Number Calculation
 
-- 앱 첫 실행일 = Day 1 (UserDefaults에 저장)
-- 오늘 Day = (오늘 - 첫 실행일) + 1
-- 365일 초과 시 mod 연산으로 반복
-- 질문이 365개 미만이면 질문 수로 반복
-- 앱 삭제 후 재설치 시 첫 실행일 리셋 → Day 1부터 재시작 (기록도 삭제됨, 의도된 동작)
+- First launch date = Day 1 (stored in UserDefaults)
+- Today's Day = (today − first launch date) + 1
+- Wraps around after 365 using modulo
+- If fewer than 365 questions exist, wraps at the question count
+- App deletion and reinstall resets the first launch date → Day 1 restarts (records are also deleted — intended behavior)
 
-### 스트릭 계산
+### Streak Calculation
 
-- **총 기록 수**: Entry 테이블 전체 row 수
-- **연속 일수**: 오늘부터 역순으로 연속된 날짜 수 (하루 빠지면 종료)
-
----
-
-## 광고 전략
-
-| 위치 | 광고 여부 | 형태 |
-|------|-----------|------|
-| 오늘 질문 화면 | 없음 | — |
-| 입력 중 | 없음 | — |
-| 잠금화면 위젯 | 없음 | — |
-| 저장 직후 | 있음 | 전면 (Interstitial) |
-| 기록 목록 | 추후 검토 | 배너 (선택) |
-
-- 첫 출시: 전면 광고만
-- 추후: 배너 추가 또는 "광고 제거" 유료 옵션
+- **Total entries:** total row count in the Entry table
+- **Consecutive days:** count backward from today, stop at the first missing day
 
 ---
 
-## 질문 콘텐츠 계획
+## Ad Strategy
 
-**17개 카테고리:**
-사람 / '이게 없었다면 어땠을까' / 작고 사소한 것 / 몸·감각 / 나 자신 / 어려움 속의 좋은 것 / 기대 / 관계 깊이 / 성취 / 몰입 / 의미 / 성장 / 자연 / 베풂 / 몸 돌봄 / 평온 / 희망
+| Location | Ads | Format |
+|----------|-----|--------|
+| Today screen (question view) | None | — |
+| While writing | None | — |
+| Lock screen widget | None | — |
+| Immediately after saving | Yes | Interstitial (full-screen) |
+| Record list | TBD later | Banner (optional) |
 
-**출시 목표:** 60~90개 (17개 카테고리에 고르게 배분)  
-**최종 목표:** 365개 (업데이트로 순차 추가)
-
-Day 배정 원칙: 17개 카테고리가 1년에 고르게 분산되어 매일 결이 다르게.
+- v1.0: interstitial only
+- Future: add banner option or paid "remove ads" upgrade
 
 ---
 
-## 출시 범위 (v1.0)
+## Question Content Plan
 
-**포함:**
-- 화면 3개 (오늘 / 기록 목록 / 설정)
-- 잠금화면 위젯 (Rectangular)
-- 저장 후 전면 광고
-- 한 달 전 기록 돌아보기
-- 스트릭 (총 기록 수 + 연속 일수)
-- 질문 60~90개
+**17 categories:**
+People / "What if this didn't exist?" / Small & simple things / Body & senses / Myself / Good within difficulty / Anticipation / Depth of relationships / Achievement / Flow / Meaning / Growth / Nature / Giving / Self-care / Stillness / Hope
 
-**미포함 (추후):**
-- 홈화면 위젯
-- 달력형 기록 보기
-- 광고 제거 유료 구매
-- 기록 내보내기
-- Android 버전
+**Launch target:** 60–90 questions, distributed evenly across all 17 categories
+**Long-term goal:** 365 questions, added gradually via app updates
+
+**Day assignment rule:** Categories are spread evenly across the year so each day feels distinct in tone.
+
+> **Note:** Question content must be written and day-assigned before the app ships. This is a content task independent of development and should be started in parallel.
+
+---
+
+## v1.0 Scope
+
+**Included:**
+- 3 screens (Today / Record List / Settings)
+- Lock screen widget (Rectangular)
+- Full-screen ad after saving
+- "A month ago today" memory feature
+- Streak display (total entries + consecutive days)
+- 60–90 questions at launch
+
+**Excluded (future releases):**
+- Home screen widget
+- Calendar-style record view
+- Paid "remove ads" purchase
+- Export records feature
+- Android version
