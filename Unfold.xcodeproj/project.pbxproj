@@ -1,0 +1,662 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0617D6E5454D425932549C59 /* StreakServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D61BDECA978B120561AD92D /* StreakServiceTests.swift */; };
+		0BBC1D5075A9F59F2A1BC017 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A7405C8882554D8F45747B /* Question.swift */; };
+		1C24BB14B04A603A72917865 /* QuestionBankTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 031EB5671DD2340FD987D089 /* QuestionBankTests.swift */; };
+		206324843C320BD99724F854 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 24EEE0971CB8DD9A1A0436D8 /* Assets.xcassets */; };
+		31D830CBB1684A7DFBA9E447 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32D5C52E0FE0C71A9312253E /* SettingsView.swift */; };
+		31FD1BDC39F1A99A53D2BF9F /* RecordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A97D4AF86CDF3F4B4124D9F /* RecordDetailView.swift */; };
+		3975C5981E0F1EBA9116A845 /* PostSaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3C7397C3B89B880F5D43BCF /* PostSaveView.swift */; };
+		3F8F33DBCBE54E9054290157 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 668623FF6B941C13A958030A /* Entry.swift */; };
+		401CE569B2ED6F2F0716FB1D /* DayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C067BB2D08EBE6CC3C1FB3AE /* DayService.swift */; };
+		5D16D057E972A12869635D85 /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3A7405C8882554D8F45747B /* Question.swift */; };
+		5ECDC7331B5D2C9DAD3422D5 /* QuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = C23F03E72704C820C0FE89AD /* QuestionBank.swift */; };
+		638C61E9BB7E13B9FA8FED5D /* StreakService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA056AEC588073B39E056D9A /* StreakService.swift */; };
+		7753425F221F175754C5CABE /* RecordListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8B1B1FA37DD0163B7371E8A /* RecordListView.swift */; };
+		80AC968A929C28AD1BA855A0 /* UnfoldWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A3833DB62B1519FBEAB67DE1 /* UnfoldWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8DE2870F50D391430E9B7E7C /* UnfoldWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DC5CF5A36F5A4FFD3DB916C /* UnfoldWidget.swift */; };
+		993258B4B70FB2845DD5072B /* AdManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 486DDF5E22502976AD8BA973 /* AdManager.swift */; };
+		9ED7E46822AC946700F32D25 /* DayServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12319BC84F2F207EA753E60E /* DayServiceTests.swift */; };
+		C3E4868D0C97FBA2BE030F26 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5907F4F50866751426F8AC0A /* TodayView.swift */; };
+		C7319DDDB16E929ABD165D4E /* QuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = C23F03E72704C820C0FE89AD /* QuestionBank.swift */; };
+		DA6367E5C1DEFBF41985FB38 /* UnfoldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA7BA45ED4C94F316FD6E10 /* UnfoldApp.swift */; };
+		EE3454A2C1F3F6FC3104059E /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 9021491F3EACD095B8C963B4 /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0B85BF6FDABEB3AAAE720ED6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C041CD1583C3B51080EA18E3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ABDA9E6386A6994C9597B4F2;
+			remoteInfo = Unfold;
+		};
+		5B9FB2C77AF23B02BA3BCBEA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C041CD1583C3B51080EA18E3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EB07BC80CF941E0FD9CD8CC2;
+			remoteInfo = UnfoldWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		537383F9570E9532D6EEE615 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				80AC968A929C28AD1BA855A0 /* UnfoldWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		031EB5671DD2340FD987D089 /* QuestionBankTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBankTests.swift; sourceTree = "<group>"; };
+		08E704271DE00A42A6647A31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		12319BC84F2F207EA753E60E /* DayServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayServiceTests.swift; sourceTree = "<group>"; };
+		1FA7BA45ED4C94F316FD6E10 /* UnfoldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnfoldApp.swift; sourceTree = "<group>"; };
+		20F6E4AE9AE67904C09035D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		24EEE0971CB8DD9A1A0436D8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2D61BDECA978B120561AD92D /* StreakServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakServiceTests.swift; sourceTree = "<group>"; };
+		32D5C52E0FE0C71A9312253E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		486DDF5E22502976AD8BA973 /* AdManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdManager.swift; sourceTree = "<group>"; };
+		5441B45AB28495B854E6A389 /* Unfold.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Unfold.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5907F4F50866751426F8AC0A /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		5DC5CF5A36F5A4FFD3DB916C /* UnfoldWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnfoldWidget.swift; sourceTree = "<group>"; };
+		668623FF6B941C13A958030A /* Entry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		7A97D4AF86CDF3F4B4124D9F /* RecordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordDetailView.swift; sourceTree = "<group>"; };
+		8E05D818C29946FAC49DCD35 /* UnfoldTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = UnfoldTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3833DB62B1519FBEAB67DE1 /* UnfoldWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = UnfoldWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3A7405C8882554D8F45747B /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		C067BB2D08EBE6CC3C1FB3AE /* DayService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayService.swift; sourceTree = "<group>"; };
+		C23F03E72704C820C0FE89AD /* QuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBank.swift; sourceTree = "<group>"; };
+		CA056AEC588073B39E056D9A /* StreakService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakService.swift; sourceTree = "<group>"; };
+		E14836E9EF4E2CB43925AEB2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E3C7397C3B89B880F5D43BCF /* PostSaveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostSaveView.swift; sourceTree = "<group>"; };
+		F8B1B1FA37DD0163B7371E8A /* RecordListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA8B2B55158428CCA796E219 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE3454A2C1F3F6FC3104059E /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0091DF29D0A4B9752A4835C5 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B3A7405C8882554D8F45747B /* Question.swift */,
+				C23F03E72704C820C0FE89AD /* QuestionBank.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		079EAF5151342D1F306848F3 /* UnfoldTests */ = {
+			isa = PBXGroup;
+			children = (
+				12319BC84F2F207EA753E60E /* DayServiceTests.swift */,
+				E14836E9EF4E2CB43925AEB2 /* Info.plist */,
+				031EB5671DD2340FD987D089 /* QuestionBankTests.swift */,
+				2D61BDECA978B120561AD92D /* StreakServiceTests.swift */,
+			);
+			path = UnfoldTests;
+			sourceTree = "<group>";
+		};
+		2395F5E95C94372BB18D09A0 /* AdManager */ = {
+			isa = PBXGroup;
+			children = (
+				486DDF5E22502976AD8BA973 /* AdManager.swift */,
+			);
+			path = AdManager;
+			sourceTree = "<group>";
+		};
+		457B158F06588C01A6718827 = {
+			isa = PBXGroup;
+			children = (
+				0091DF29D0A4B9752A4835C5 /* Shared */,
+				FF368A1BBBCA4EEFF53E3BD2 /* Unfold */,
+				079EAF5151342D1F306848F3 /* UnfoldTests */,
+				630C9108B698B98D4F13387C /* UnfoldWidget */,
+				DB80AEE47A6FBC4C471DBC64 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6058F88643542562BAF178A1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C067BB2D08EBE6CC3C1FB3AE /* DayService.swift */,
+				CA056AEC588073B39E056D9A /* StreakService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		630C9108B698B98D4F13387C /* UnfoldWidget */ = {
+			isa = PBXGroup;
+			children = (
+				08E704271DE00A42A6647A31 /* Info.plist */,
+				5DC5CF5A36F5A4FFD3DB916C /* UnfoldWidget.swift */,
+			);
+			path = UnfoldWidget;
+			sourceTree = "<group>";
+		};
+		65CE303A0C25043C5634FDC3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E3C7397C3B89B880F5D43BCF /* PostSaveView.swift */,
+				7A97D4AF86CDF3F4B4124D9F /* RecordDetailView.swift */,
+				F8B1B1FA37DD0163B7371E8A /* RecordListView.swift */,
+				32D5C52E0FE0C71A9312253E /* SettingsView.swift */,
+				5907F4F50866751426F8AC0A /* TodayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7E135323601247328446A505 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				668623FF6B941C13A958030A /* Entry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DB80AEE47A6FBC4C471DBC64 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5441B45AB28495B854E6A389 /* Unfold.app */,
+				8E05D818C29946FAC49DCD35 /* UnfoldTests.xctest */,
+				A3833DB62B1519FBEAB67DE1 /* UnfoldWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FF368A1BBBCA4EEFF53E3BD2 /* Unfold */ = {
+			isa = PBXGroup;
+			children = (
+				24EEE0971CB8DD9A1A0436D8 /* Assets.xcassets */,
+				20F6E4AE9AE67904C09035D8 /* Info.plist */,
+				1FA7BA45ED4C94F316FD6E10 /* UnfoldApp.swift */,
+				2395F5E95C94372BB18D09A0 /* AdManager */,
+				7E135323601247328446A505 /* Models */,
+				6058F88643542562BAF178A1 /* Services */,
+				65CE303A0C25043C5634FDC3 /* Views */,
+			);
+			path = Unfold;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ABDA9E6386A6994C9597B4F2 /* Unfold */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6C5F2C4282DCD7AB1250C71 /* Build configuration list for PBXNativeTarget "Unfold" */;
+			buildPhases = (
+				29051D3FC23E0BD0C6C3A9AD /* Sources */,
+				84753B6892C71B356D8E1378 /* Resources */,
+				AA8B2B55158428CCA796E219 /* Frameworks */,
+				537383F9570E9532D6EEE615 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E4E77330919B4A714446E5BE /* PBXTargetDependency */,
+			);
+			name = Unfold;
+			packageProductDependencies = (
+				9021491F3EACD095B8C963B4 /* GoogleMobileAds */,
+			);
+			productName = Unfold;
+			productReference = 5441B45AB28495B854E6A389 /* Unfold.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CEB3560A9F237C208CF33B06 /* UnfoldTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1E545375F5DD498A874D479 /* Build configuration list for PBXNativeTarget "UnfoldTests" */;
+			buildPhases = (
+				656417D50F0B62D47F0FFB6E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2FCDECD6AF2097694083B677 /* PBXTargetDependency */,
+			);
+			name = UnfoldTests;
+			packageProductDependencies = (
+			);
+			productName = UnfoldTests;
+			productReference = 8E05D818C29946FAC49DCD35 /* UnfoldTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB07BC80CF941E0FD9CD8CC2 /* UnfoldWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB6A89B0AD0FDC3EB1A5919C /* Build configuration list for PBXNativeTarget "UnfoldWidget" */;
+			buildPhases = (
+				1EA6326B1B014981FE98FCBF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = UnfoldWidget;
+			packageProductDependencies = (
+			);
+			productName = UnfoldWidget;
+			productReference = A3833DB62B1519FBEAB67DE1 /* UnfoldWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C041CD1583C3B51080EA18E3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					ABDA9E6386A6994C9597B4F2 = {
+						DevelopmentTeam = BYSD998XY3;
+						ProvisioningStyle = Automatic;
+					};
+					CEB3560A9F237C208CF33B06 = {
+						DevelopmentTeam = BYSD998XY3;
+					};
+					EB07BC80CF941E0FD9CD8CC2 = {
+						DevelopmentTeam = BYSD998XY3;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 818294780F6BC93092E8DFE9 /* Build configuration list for PBXProject "Unfold" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 457B158F06588C01A6718827;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				944C1B2E6F5CA62798F5C7AF /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DB80AEE47A6FBC4C471DBC64 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABDA9E6386A6994C9597B4F2 /* Unfold */,
+				CEB3560A9F237C208CF33B06 /* UnfoldTests */,
+				EB07BC80CF941E0FD9CD8CC2 /* UnfoldWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		84753B6892C71B356D8E1378 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				206324843C320BD99724F854 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1EA6326B1B014981FE98FCBF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BBC1D5075A9F59F2A1BC017 /* Question.swift in Sources */,
+				C7319DDDB16E929ABD165D4E /* QuestionBank.swift in Sources */,
+				8DE2870F50D391430E9B7E7C /* UnfoldWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29051D3FC23E0BD0C6C3A9AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				993258B4B70FB2845DD5072B /* AdManager.swift in Sources */,
+				401CE569B2ED6F2F0716FB1D /* DayService.swift in Sources */,
+				3F8F33DBCBE54E9054290157 /* Entry.swift in Sources */,
+				3975C5981E0F1EBA9116A845 /* PostSaveView.swift in Sources */,
+				5D16D057E972A12869635D85 /* Question.swift in Sources */,
+				5ECDC7331B5D2C9DAD3422D5 /* QuestionBank.swift in Sources */,
+				31FD1BDC39F1A99A53D2BF9F /* RecordDetailView.swift in Sources */,
+				7753425F221F175754C5CABE /* RecordListView.swift in Sources */,
+				31D830CBB1684A7DFBA9E447 /* SettingsView.swift in Sources */,
+				638C61E9BB7E13B9FA8FED5D /* StreakService.swift in Sources */,
+				C3E4868D0C97FBA2BE030F26 /* TodayView.swift in Sources */,
+				DA6367E5C1DEFBF41985FB38 /* UnfoldApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		656417D50F0B62D47F0FFB6E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ED7E46822AC946700F32D25 /* DayServiceTests.swift in Sources */,
+				1C24BB14B04A603A72917865 /* QuestionBankTests.swift in Sources */,
+				0617D6E5454D425932549C59 /* StreakServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2FCDECD6AF2097694083B677 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ABDA9E6386A6994C9597B4F2 /* Unfold */;
+			targetProxy = 0B85BF6FDABEB3AAAE720ED6 /* PBXContainerItemProxy */;
+		};
+		E4E77330919B4A714446E5BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EB07BC80CF941E0FD9CD8CC2 /* UnfoldWidget */;
+			targetProxy = 5B9FB2C77AF23B02BA3BCBEA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E8E4F09025AD9D91D2000AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Unfold/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.unfoldapp.unfold;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6AFB1C30FC5D19CCD9D6379C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BYSD998XY3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		6C7799E5F856434873B18BA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = Unfold/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.unfoldapp.unfold;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6F4BD7F7506B74F1A338B4C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = UnfoldWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.unfoldapp.unfold.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		73FCF4123AEA7A76E271AE0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = UnfoldTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.unfoldapp.unfoldtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Unfold.app/Unfold";
+			};
+			name = Debug;
+		};
+		83AE96F90873EBC6975B64DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = UnfoldTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.unfoldapp.unfoldtests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Unfold.app/Unfold";
+			};
+			name = Release;
+		};
+		A9642584F160DB784C3F8042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BYSD998XY3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F441A63206E8C19CB71CE8C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = UnfoldWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.unfoldapp.unfold.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		818294780F6BC93092E8DFE9 /* Build configuration list for PBXProject "Unfold" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9642584F160DB784C3F8042 /* Debug */,
+				6AFB1C30FC5D19CCD9D6379C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1E545375F5DD498A874D479 /* Build configuration list for PBXNativeTarget "UnfoldTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73FCF4123AEA7A76E271AE0D /* Debug */,
+				83AE96F90873EBC6975B64DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB6A89B0AD0FDC3EB1A5919C /* Build configuration list for PBXNativeTarget "UnfoldWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F4BD7F7506B74F1A338B4C8 /* Debug */,
+				F441A63206E8C19CB71CE8C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D6C5F2C4282DCD7AB1250C71 /* Build configuration list for PBXNativeTarget "Unfold" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C7799E5F856434873B18BA8 /* Debug */,
+				0E8E4F09025AD9D91D2000AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		944C1B2E6F5CA62798F5C7AF /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9021491F3EACD095B8C963B4 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 944C1B2E6F5CA62798F5C7AF /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C041CD1583C3B51080EA18E3 /* Project object */;
+}
